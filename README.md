@@ -1,5 +1,7 @@
 # Cats vs Dogs Classifier
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+
 Compares four classical machine learning models on cat and dog photos, using the grayscale histogram as the only feature.
 
 ## Pipeline
